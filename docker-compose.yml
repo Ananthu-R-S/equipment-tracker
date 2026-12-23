@@ -1,0 +1,32 @@
+services:
+  mongodb:
+    image: mongo:7
+    container_name: equipment-mongodb
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  backend:
+    build: ./backend
+    container_name: equipment-backend
+    ports:
+      - "4000:4000"
+    environment:
+      PORT: 4000
+      MONGO_URI: mongodb://mongodb:27017/equipment_tracker
+      CLIENT_URL: http://localhost:5173
+      JWT_SECRET: equipment_tracker_secret_2026
+    depends_on:
+      - mongodb
+
+  frontend:
+    build: ./frontend
+    container_name: equipment-frontend
+    ports:
+      - "5173:5173"
+    depends_on:
+      - backend
+
+volumes:
+  mongo_data:
