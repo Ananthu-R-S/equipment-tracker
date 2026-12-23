@@ -43,7 +43,7 @@ Tools
 - Docker
 
 Project Structure
-
+```
 Equipment tracker/
 ├── backend/
 │   ├── config/
@@ -61,7 +61,7 @@ Equipment tracker/
 │
 ├── docker-compose.yml
 └── README.md
-
+```
 Running the Project Using Docker
 
 Requirements
@@ -117,16 +117,17 @@ The application supports three equipment statuses:
 - In Use
 - Maintenance
 
-API Endpoints
+## API Endpoints
 
-Method| Endpoint| Description
-POST| /api/auth/register| Register user
-POST| /api/auth/login| Login user
-GET| /api/equipment| Get all equipment
-GET| /api/equipment/:id| Get equipment by ID
-POST| /api/equipment| Add equipment
-PUT| /api/equipment/:id| Update equipment
-DELETE| /api/equipment/:id| Delete equipment
+| Method | Endpoint | Description |
+|:---:|---|---|
+| POST | `/api/auth/register` | Register user |
+| POST | `/api/auth/login` | Login user |
+| GET | `/api/equipment` | Get all equipment |
+| GET | `/api/equipment/:id` | Get equipment by ID |
+| POST | `/api/equipment` | Add equipment |
+| PUT | `/api/equipment/:id` | Update equipment |
+| DELETE | `/api/equipment/:id` | Delete equipment |
 
 Equipment API endpoints require authentication.
 
