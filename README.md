@@ -92,7 +92,9 @@ Running Locally
 Backend
 
 cd backend
+
 npm install
+
 npm run dev
 
 Configure the backend ".env" file with the required port, MongoDB connection URL, client URL, and JWT secret.
@@ -102,7 +104,9 @@ Frontend
 Open another terminal:
 
 cd frontend
+
 npm install
+
 npm run dev
 
 Open "http://localhost:5173" in your browser.
