@@ -143,7 +143,7 @@ Author
 
 Developed as an Equipment Tracker assignment using React, Node.js, Express, MongoDB, and Docker.
 
-# Demo Login Credentials
+Demo Login Credentials
 
 Username: admin
 Password: admin123
