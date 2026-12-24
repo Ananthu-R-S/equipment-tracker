@@ -154,3 +154,18 @@ application for the first time, please register using
 the same credentials.
 
 Note: These credentials are provided only for project demonstration.
+
+Project Demo Video
+
+Watch the complete demonstration of the Equipment Tracker application:
+
+https://drive.google.com/file/d/1Q6rnmsbo_sm3Xv0UclsUJlpD8ZwqGvay/view?usp=drive_link
+
+The video covers:
+- User registration and login
+- Equipment dashboard
+- Adding, updating, and deleting equipment
+- Equipment status management
+- Real-time updates using Socket.IO
+- Backend implementation
+- Docker setup and execution
