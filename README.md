@@ -142,3 +142,14 @@ Socket.IO is used to broadcast equipment creation, updates, and deletion events 
 Author
 
 Developed as an Equipment Tracker assignment using React, Node.js, Express, MongoDB, and Docker.
+
+## Demo Login Credentials
+
+Username: admin
+Password: admin123
+
+If the credentials are not recognised when running the
+application for the first time, please register using
+the same credentials.
+
+Note: These credentials are provided only for project demonstration.
