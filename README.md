@@ -146,6 +146,7 @@ Developed as an Equipment Tracker assignment using React, Node.js, Express, Mong
 Demo Login Credentials
 
 Username: admin
+
 Password: admin123
 
 If the credentials are not recognised when running the
